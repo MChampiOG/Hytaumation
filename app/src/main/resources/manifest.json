@@ -1,0 +1,18 @@
+{
+  "Group": "org.example",
+  "Name": "ExamplePlugin",
+  "Version": "1.0.0",
+  "Description": "An example Hytale server plugin",
+  "Authors": [
+    {
+      "Name": "Your Name"
+    }
+  ],
+  "Main": "org.example.ExamplePlugin",
+  "ServerVersion": "*",
+  "Dependencies": {},
+  "OptionalDependencies": {},
+  "DisabledByDefault": false,
+  "IncludesAssetPack": false,
+  "SubPlugins": []
+}
